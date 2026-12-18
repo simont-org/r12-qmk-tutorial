@@ -177,5 +177,4 @@ Le etichette dei tasti sono al massimo di 3 caratteri (`ESC`, `ENT`, `F12`, `TO2
 
 # Todo
 
- - Provare il display sull'hardware (codice pronto, verificato solo in simulazione)
  - Disegnare un case da stampare in 3d
